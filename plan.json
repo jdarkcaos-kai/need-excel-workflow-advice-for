@@ -1,0 +1,44 @@
+{
+  "id": "P-0010",
+  "source_idea_id": "I-0077",
+  "name": "Need Excel workflow advice for multi-region data cleanup and tracking progress",
+  "problem": "Necesidad de automatizar la limpieza de datos y seguimiento de progreso en Excel para múltiples regiones.",
+  "audience": "Profesionales de datos y analistas que trabajan con grandes volúmenes de datos en Excel.",
+  "mvp": "Una herramienta que permite a los usuarios cargar archivos de Excel, aplicar reglas de limpieza de datos y generar informes de progreso.",
+  "stack": [
+    "Python",
+    "Pandas",
+    "Flask"
+  ],
+  "roadmap": [
+    "Investigar las necesidades específicas de los usuarios y definir las reglas de limpieza de datos.",
+    "Desarrollar la funcionalidad básica para cargar y procesar archivos de Excel.",
+    "Implementar la generación de informes de progreso y pruebas de usuario."
+  ],
+  "risks": [
+    "Dificultades en la integración con diferentes formatos de Excel.",
+    "Resistencia de los usuarios a adoptar una nueva herramienta.",
+    "Problemas de escalabilidad con grandes volúmenes de datos."
+  ],
+  "category": "automatización",
+  "priority": "media",
+  "source": "reddit",
+  "status": "draft",
+  "notes": "",
+  "plan_generated_at": "2026-05-06T19:09:32.512881Z",
+  "build_generated_at": null,
+  "build_path": "",
+  "build_template": "",
+  "build_status": "not_built",
+  "audit_generated_at": null,
+  "audit_status": "",
+  "audit_summary": "",
+  "audit_report_path": "",
+  "llm_audit_generated_at": null,
+  "llm_audit_status": "",
+  "llm_audit_summary": "",
+  "llm_audit_report_path": "",
+  "llm_audit_model": "",
+  "created_at": "2026-05-06T19:09:19.271016Z",
+  "updated_at": "2026-05-06T19:09:32.512889Z"
+}
